@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">金条参考价</string>
+    <string name="app_description">金价参考（元/克），非建行官方报价，以建行为准</string>
+    <string name="cd_refresh">刷新</string>
+</resources>
